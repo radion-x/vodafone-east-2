@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Referrals | Vodafone Business Centre Sydney East</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script type="module" crossorigin src="/assets/main-NP0-U5go.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-gTlhI4BZ.css">
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+    <div class="noise"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" style="text-decoration:none;">
+          <div class="logo-wrapper custom-logo-wrapper">
+            <div class="v-icon">
+              <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#E60000"/>
+                <path d="M63.8 45.4C63.8 61.6 51.5 73.6 36.9 73.6C30.9 73.6 25.5 71.6 21 68C23.6 68.3 26.5 67.4 28.6 65.5C32.1 62.4 33.2 57.3 33.2 53.6C33.2 46.5 28.1 43.1 22.1 43.1C16.8 43.1 11.9 46.8 11.9 55C11.9 72.8 24.5 90 49.6 90C75.2 90 88.1 71.2 88.1 49.6C88.1 29 74.3 10 49.6 10C42.9 10 36.6 11.8 31 15C33.3 14.5 35.8 14.2 38.3 14.2C54.4 14.2 63.8 28.3 63.8 45.4Z" fill="white"/>
+              </svg>
+            </div>
+            <div class="v-text-col">
+              <span class="v-word">vodafone</span>
+              <span class="v-sub">business</span>
+            </div>
+            <div class="v-divider"></div>
+            <div class="v-text-right">
+              <strong>Business Centre</strong> <span>Sydney East</span>
+            </div>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="about.html" class="hover-link">About Us</a>
+          <a href="services.html" class="hover-link">Our Solutions</a>
+          <a href="referrals.html" class="hover-link" style="color:var(--white);">Referrals</a>
+          <a href="contact.html" class="hover-link">Contact</a>
+          <a href="book.html" class="btn btn-glass magnetic-btn">Book Appointment</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-bg"></div>
+      <button class="close-menu-btn" id="closeMenuBtn">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="mobile-links">
+        <a href="index.html" class="stagger-link">Home</a>
+        <a href="about.html" class="stagger-link">About Us</a>
+        <a href="services.html" class="stagger-link">Our Solutions</a>
+        <a href="referrals.html" class="stagger-link">Referrals</a>
+        <a href="contact.html" class="stagger-link">Contact</a>
+        <a href="book.html" class="btn btn-primary magnetic-btn" style="margin-top:2rem;">Book Appointment</a>
+      </div>
+    </div>
+
+    <!-- Inner Page Hero -->
+    <header class="inner-hero" style="min-height: 40vh; padding-top: 12rem;">
+      <div class="inner-hero-bg">
+        <img src="/images/vodafone_east_small_business.jpg" alt="Partner Referrals" class="bw-image" style="object-position: center 30%;">
+        <div class="inner-hero-overlay"></div>
+      </div>
+      <div class="inner-hero-content reveal-up">
+        <div class="section-label" style="border-color:var(--v-red); color:var(--v-red);">Grow Together</div>
+        <h1 class="inner-hero-title">Refer and <span class="text-glow">Earn.</span></h1>
+        <p class="inner-hero-desc">Receive incentives for referring new businesses to the Vodafone Business Centre Sydney East.</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-content">
+      <div class="container contact-grid">
+        
+        <!-- Info -->
+        <div class="contact-info reveal-up">
+          <h2 class="text-glow" style="font-size: 2.5rem; margin-bottom: 2rem;">How It <span class="text-outline">Works.</span></h2>
+          <p style="color:var(--text-muted); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+            Do you know a business that could benefit from better telecommunications support, lower costs, or more reliable connectivity?
+          </p>
+          <p style="color:var(--white); font-size: 1.15rem; line-height: 1.8; margin-bottom: 3rem; font-weight:500;">
+            Referrers will receive incentives for any new contract signed with Vodafone, whether for new services or moving/porting services from other networks.
+          </p>
+          <div class="bento-grid-1" style="gap:2rem;">
+            <div class="glass-card hover-glow" style="padding: 2rem;">
+              <h4 class="text-glow" style="font-size: 1.25rem; margin-bottom: 0.5rem; font-family:var(--font-heading);"><i data-lucide="check-circle-2" style="color:var(--v-red); margin-right:0.5rem; vertical-align:middle;"></i>1. Submit Details</h4>
+              <p style="color:var(--text-muted); font-size:1rem;">Fill out the referral form highlighting the company and contact person you are referring.</p>
+            </div>
+            <div class="glass-card hover-glow" style="padding: 2rem;">
+              <h4 class="text-glow" style="font-size: 1.25rem; margin-bottom: 0.5rem; font-family:var(--font-heading);"><i data-lucide="phone-call" style="color:var(--v-red); margin-right:0.5rem; vertical-align:middle;"></i>2. We Connect</h4>
+              <p style="color:var(--text-muted); font-size:1rem;">Our team will reach out directly to the referred business and structure a tailored solution.</p>
+            </div>
+            <div class="glass-card hover-glow" style="padding: 2rem;">
+              <h4 class="text-glow" style="font-size: 1.25rem; margin-bottom: 0.5rem; font-family:var(--font-heading);"><i data-lucide="gift" style="color:var(--v-red); margin-right:0.5rem; vertical-align:middle;"></i>3. You Earn</h4>
+              <p style="color:var(--text-muted); font-size:1rem;">Once the contract is signed, you receive your referral incentive. Let's grow together.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Referral Form -->
+        <div class="info-box reveal-up" style="transition-delay:0.2s;">
+          <form action="mailto:referrals@vbcsydneyeast.com.au" method="post" enctype="text/plain">
+            
+            <h3 class="text-glow" style="font-size: 1.75rem; margin-bottom: 1.5rem; border-bottom:1px solid var(--border-glass); padding-bottom:1rem;">Your Details</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+              <div class="form-group">
+                <label class="form-label">First Name *</label>
+                <input type="text" class="form-control" name="Referrer_FirstName" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name *</label>
+                <input type="text" class="form-control" name="Referrer_LastName" required>
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+              <div class="form-group">
+                <label class="form-label">Email Address *</label>
+                <input type="email" class="form-control" name="Referrer_Email" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Contact Number *</label>
+                <input type="tel" class="form-control" name="Referrer_Phone" required>
+              </div>
+            </div>
+
+            <h3 class="text-glow" style="font-size: 1.75rem; margin: 3rem 0 1.5rem; border-bottom:1px solid var(--border-glass); padding-bottom:1rem;">Referral Details</h3>
+            <div class="form-group">
+              <label class="form-label">Company Being Referred *</label>
+              <input type="text" class="form-control" name="Referred_BusinessName" required>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+              <div class="form-group">
+                <label class="form-label">Contact Name *</label>
+                <input type="text" class="form-control" name="Referred_ContactName" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Contact Position</label>
+                <input type="text" class="form-control" name="Referred_Position">
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+              <div class="form-group">
+                <label class="form-label">Contact Email *</label>
+                <input type="email" class="form-control" name="Referred_Email" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Contact Number *</label>
+                <input type="tel" class="form-control" name="Referred_Phone" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Relationship to Referral (Optional)</label>
+              <input type="text" class="form-control" name="Relationship">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg magnetic-btn" style="width:100%; margin-top:2rem;">
+              Submit Referral <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer / CTA -->
+    <footer id="contact" class="footer">
+      <div class="footer-main">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" style="text-decoration:none;">
+              <div class="logo-wrapper custom-logo-wrapper footer-logo-wrapper">
+                <div class="v-icon">
+                  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="50" fill="#E60000"/>
+                    <path d="M63.8 45.4C63.8 61.6 51.5 73.6 36.9 73.6C30.9 73.6 25.5 71.6 21 68C23.6 68.3 26.5 67.4 28.6 65.5C32.1 62.4 33.2 57.3 33.2 53.6C33.2 46.5 28.1 43.1 22.1 43.1C16.8 43.1 11.9 46.8 11.9 55C11.9 72.8 24.5 90 49.6 90C75.2 90 88.1 71.2 88.1 49.6C88.1 29 74.3 10 49.6 10C42.9 10 36.6 11.8 31 15C33.3 14.5 35.8 14.2 38.3 14.2C54.4 14.2 63.8 28.3 63.8 45.4Z" fill="white"/>
+                  </svg>
+                </div>
+                <div class="v-text-col">
+                  <span class="v-word" style="color:var(--black);">vodafone</span>
+                  <span class="v-sub" style="color:var(--black);">business</span>
+                </div>
+                <div class="v-divider"></div>
+                <div class="v-text-right">
+                  <strong style="color:var(--black);">Business Centre</strong> <span style="color:var(--black);">Sydney East</span>
+                </div>
+              </div>
+            </a>
+            <p class="footer-desc mt-4">Your local partner for world-class connectivity, tailored solutions, and dedicated support.</p>
+          </div>
+          
+          <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <div class="contact-list">
+              <a href="tel:1300668383" class="contact-link hover-link">
+                <i data-lucide="phone"></i> 1300 668 383
+              </a>
+              <a href="mailto:sales@vbcsydneyeast.com.au" class="contact-link hover-link">
+                <i data-lucide="mail"></i> sales@vbcsydneyeast.com.au
+              </a>
+              <div class="contact-link">
+                <i data-lucide="map-pin"></i> 
+                <span>Shop 1/1 Edgecliff Rd,<br>Woollahra NSW 2025</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="footer-hours">
+            <h4>Business Hours</h4>
+            <div class="contact-link">
+              <i data-lucide="clock"></i>
+              <span>By appointment.<br>Out of hours appointments available.<br>Call to make a booking.</span>
+            </div>
+            <a href="https://vbcsydneyeast.com.au/" target="_blank" class="contact-link hover-link mt-4" style="color: var(--v-red);">
+              <i data-lucide="globe"></i> Visit Main Website
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="container flex-between">
+          <p>&copy; 2026 Vodafone Business Centre Sydney East. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="referrals.html">Referrals</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
