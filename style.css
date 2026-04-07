@@ -432,3 +432,6 @@ textarea.form-control { resize: vertical; min-height: 150px; }
   .info-box { padding: 2.5rem; }
   .inner-hero { padding: 10rem 1.5rem 4rem; }
 }
+
+/* New Logo Image Style */
+.vf-logo-img { height: 48px; width: auto; flex-shrink: 0; }
